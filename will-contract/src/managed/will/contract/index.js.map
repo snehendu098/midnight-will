@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "file": "index.js",
+  "sourceRoot": "../../../../",
+  "sources": ["src/will.compact"],
+  "names": [],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;EAAA;;;;;;;;;;MAQA,AAAA,WAKC;;;;;cAL0B,cAAuB;cAAE,gBAAyB;;;;;;;;;;;;;;;;;;;;;;;;;yCAAlD,cAAuB,+BAAE,gBAAyB;;;;;;;;;6CAAlD,cAAuB;6CAAE,gBAAyB;;;OAK5E;MAED,AAAA,KAKC;;;;;cALoB,YAAqB;;;;;;;;;;;;;;;;;;yCAArB,YAAqB;;;;;;;kEAArB,YAAqB;;;OAKzC;;;;;;GACA;EArBD;;;;;;;;;;;;;;;;;;;;;;;;;;;;;IAIA;;;;;;;;;;yEAA0C;IAC1C;;;;;;;;;yEAAqC;IACrC;;;;;;;;;yEAAkC;;;;;;;GAejC;EAbD,AAAA,cAKC,4BAL0B,cAAuB,EAAE,gBAAyB;UACrE,qBAA4C,GAAb,cAAY;UAC3C,uBAAgD,GAAf,gBAAc;IACrD;;;;;;;;;;2HAAmB,uBAAqB;;;;;wEAA7B;UACX,KAAa;IAAb;;;;;;;;;;6FAAA,KAAa;;;;wEAAA;;GACd;EAED,AAAA,QAKC,4BALoB,YAAqB;qDAChC;;;;;;;;;;;0HAAU;;UACZ,mBAAwC,GAAX,YAAU;oDACtC;;;;;;;;;;;2KAAmB,mBAAiB;;;;yHAAzB;;IAClB;;;;;;;;;yEAAU;;GACX;;;;;;;;;;;;;;;;IAhBD;;;;;uCAAA;;;;;;;;;;;;;;;;4GAA0C;;;;;;uCAA1C;;;;;;;;;;;;4GAA0C;;;;;;;;;;;;;;uCAA1C;;;;;;;;;;;;;;;4GAA0C;;;;;;;;;KAAA;IAC1C;qCAAA;;;;;;;;;;;0GAAqC;KAAA;IACrC;qCAAA;;;;;;;;;;;0GAAkC;KAAA;;;;;;;;;;"
+}

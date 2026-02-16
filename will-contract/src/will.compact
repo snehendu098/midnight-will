@@ -1,0 +1,21 @@
+pragma language_version >= 0.20;
+
+import CompactStandardLibrary;
+
+export ledger beneficiary: Set<Bytes<32>>;
+export ledger deposit_count: Counter;
+export ledger is_claimed: Boolean;
+
+export circuit create_will(depositor_id: Bytes<32>, beneficiary_id: Bytes<32>): [] {
+  const disclosed_depositor = disclose(depositor_id);
+  const disclosed_beneficiary = disclose(beneficiary_id);
+  beneficiary.insert(disclosed_beneficiary);
+  deposit_count.increment(1);
+}
+
+export circuit claim(claimer_id: Bytes<32>): [] {
+  assert(!is_claimed, "already claimed");
+  const disclosed_claimer = disclose(claimer_id);
+  assert(beneficiary.member(disclosed_claimer), "not a beneficiary");
+  is_claimed = true;
+}
